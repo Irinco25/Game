@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="hatdog.css" />
+</head>
+<body>
+  <div class="game-container">
+    <header class="header">
+      <h1>Rock Paper Scissors</h1>
+      <p>Play vs Random AI! Choose your move!</p>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score-box player">
+        <h2>You</h2>
+        <span id="player-score">0</span>
+      </div>
+      <div class="score-box ties">
+        <h2>Ties</h2>
+        <span id="ties-score">0</span>
+      </div>
+      <div class="score-box computer">
+        <h2>AI</h2>
+        <span id="computer-score">0</span>
+      </div>
+    </section>
+
+    <section class="choices">
+      <button class="choice-btn" data-choice="rock" aria-label="Rock">✊<span>Rock</span></button>
+      <button class="choice-btn" data-choice="paper" aria-label="Paper">✋<span>Paper</span></button>
+      <button class="choice-btn" data-choice="scissors" aria-label="Scissors">✌️<span>Scissors</span></button>
+    </section>
+
+    <section class="result-section">
+      <div class="result-message" id="result-text">Make a choice!</div>
+      
+      <div class="choices-row">
+        <div class="choice-display">
+          <h3>Your Choice</h3>
+          <div id="user-choice-icon" class="choice-icon">❔</div>
+        </div>
+        <div class="vs-text">VS</div>
+        <div class="choice-display">
+          <h3>AI's Choice</h3>
+          <div id="ai-choice-icon" class="choice-icon">❔</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <button id="reset-btn" aria-label="Reset Game">Reset</button>
+    </footer>
+  </div>
+
+  <script src="ambot.js"></script>
+</body>
+</html>
